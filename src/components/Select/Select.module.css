@@ -1,0 +1,28 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex: 1
+}
+
+.select {
+    width: var(--input-width);
+    border-radius: var(--input-radius);
+    padding: 10px;
+    border: 1px solid var(--input-border);
+    background-color: var(--input-bg);
+    height: var(--input-height);
+    color: var(--input-text);
+    cursor: pointer;
+    font-size: var(--fs-sm);
+}
+
+.select:hover {
+    background-color: var(--input-hover-bg);
+}
+
+.text {
+        font-size: var(--fs-sm);
+    font-weight: bold;
+    color: var(--input-text-color);
+}

@@ -1,0 +1,98 @@
+.wrapper {
+  position: relative;
+}
+
+.trigger {
+  width: 100%;
+  height: 50px;
+  padding: 0 32px 0 12px;
+  background-color: var(--primary-bg);
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'><path d='M1 1l4 4 4-4' stroke='%23888888' stroke-width='2' fill='none' stroke-linecap='round'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  color: var(--text-color);
+  border: 1px solid var(--table-border);
+  border-radius: var(--radius-sm);
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: inherit;
+  box-sizing: border-box;
+}
+
+.trigger:focus {
+  outline: none;
+  border-color: var(--secondary-color);
+}
+
+.popover {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 4px;
+  z-index: 20;
+  background: var(--primary-bg);
+  border: 1px solid var(--table-border);
+  border-radius: var(--radius-sm);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  padding: 12px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 8px;
+  border-top: 1px solid var(--table-border);
+  margin-top: 8px;
+}
+
+.footerButton {
+  background: none;
+  border: none;
+  color: var(--secondary-color);
+  cursor: pointer;
+  font-weight: 600;
+  font-size: var(--fs-sm);
+}
+
+.footerButton:hover {
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   Estilização Customizada e Elegante para o Calendário (Modo Escuro / Claro)
+   ========================================================================== */
+
+/* Estilo para todos os botões de dia comuns */
+.customDay {
+  border-radius: 50% !important;
+  color: var(--text-color);
+  transition: background-color 0.2s ease;
+}
+
+/* 1. DIA INICIAL (START) - CÍRCULO LARANJA PERFEITO */
+.customStart {
+  background-color: var(--secondary-color) !important;
+  color: #ffffff !important;
+  border-radius: 50% !important;
+}
+
+/* 2. DIA FINAL (END) - CÍRCULO AZUL PERFEITO */
+.customEnd {
+  background-color: #2563EB !important;
+  color: #ffffff !important;
+  border-radius: 50% !important;
+}
+
+/* 3. DIAS DO MEIO - SEM FUNDO ESCURO OU BRANCO, APENAS O NÚMERO DESTACADO EM COR SUAVE */
+.customMiddle {
+  background-color: transparent !important; /* Totalmente transparente */
+  color: #38BDF8 !important; /* Um tom de azul claro/ciano super moderno para o número */
+  font-weight: 700 !important; /* Negrito para destacar os dias selecionados no meio */
+  border-radius: 0 !important;
+}
+
+/* Hover suave nos dias */
+.customDay:hover {
+  background-color: rgba(234, 88, 12, 0.15) !important;
+}

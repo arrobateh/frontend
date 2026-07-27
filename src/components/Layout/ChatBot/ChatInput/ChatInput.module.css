@@ -1,0 +1,83 @@
+.container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 14px;
+}
+
+.input {
+  flex: 1;
+
+  height: 40px;
+
+  padding: 0 12px;
+
+  background-color: var(--secondary-bg);
+  color: var(--text-color);
+
+  border: 1px solid var(--table-border);
+  border-radius: var(--radius-sm);
+
+  font-size: var(--fs-sm);
+
+  outline: none;
+
+  transition: border-color var(--transition-fast);
+}
+
+.input::placeholder {
+  color: var(--text-color);
+  opacity: 0.45;
+}
+
+.input:focus {
+  border-color: var(--primary-color);
+}
+
+.input:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 1px;
+}
+
+.button {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+
+  background-color: var(--secondary-color);
+  color: #ffffff;
+
+  border: none;
+  border-radius: var(--radius-sm);
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: background-color var(--transition-fast), transform 0.1s ease, opacity var(--transition-fast);
+}
+
+.button:hover:not(:disabled) {
+  background-color: var(--secondary-color-hover);
+}
+
+.button:active:not(:disabled) {
+  transform: scale(0.93);
+}
+
+.button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.button:focus-visible {
+  outline: 3px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+.sendIcon {
+  width: 18px;
+  height: 18px;
+}

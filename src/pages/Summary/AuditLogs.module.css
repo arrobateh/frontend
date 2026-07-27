@@ -1,0 +1,138 @@
+.pageContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    flex: 1 1 auto;
+    gap: 20px;
+    padding: 24px;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+    height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior-y: contain;
+}
+
+.tableContainer {
+    display: flex;
+    flex: 2;
+    flex-direction: column;
+    gap: 20px;
+    background-color: var(--primary-bg);
+    padding: 20px;
+    border-radius: var(--radius-sm);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.cardContainer {
+    gap: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+
+.actionGroup {
+    display: flex;
+    flex: 1;
+    justify-content: flex-end;
+}
+
+.errorBadge {
+    background-color: var(--error-color);
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: var(--fs-sm);
+    font-weight: 600;
+    color: var(--text-sidebar);
+}
+
+.successBadge {
+    background-color: var(--success-color);
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: var(--fs-sm);
+    font-weight: 600;
+    color: var(--text-sidebar);
+}
+
+.pages {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    height: fit-content
+}
+
+.pagesButtons {
+    display: flex;
+    flex-direction: row;
+    gap: 20px
+}
+
+.filtersCard {
+    display: flex;
+    align-items: flex-end;
+    gap: 16px;
+    background: var(--primary-bg);
+    border-radius: var(--radius-sm);
+    padding: 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    flex-wrap: wrap;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.filterField {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+    min-width: 140px;
+}
+
+ @media (max-width: 1270px) {
+  .filtersCard {
+        align-items: normal;
+        flex-direction: column;
+    }
+}
+@media (max-width: 1024px) {
+    .pageContainer {
+        height: 100%;
+        min-height: 0;
+        margin-top:4rem;
+        padding: 16px;
+        overflow-y: auto;
+        overflow-x: hidden;
+    }
+
+    .cardContainer {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 16px;
+    }
+
+    .tableContainer {
+        flex: none;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .cardContainer {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+} 

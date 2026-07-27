@@ -1,0 +1,157 @@
+:global(dialog):has(.detailContent) {
+    width: min(92vw, 640px);
+    max-width: 640px;
+    max-height: 85vh;
+    padding: 0;
+    overflow-y: auto;
+    scrollbar-gutter: stable;
+}
+
+/* Sobrescreve o .content interno do Modal compartilhado */
+:global(dialog):has(.detailContent) > div {
+    padding: 28px;
+    gap: 8px;
+}
+
+.detailContent {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+}
+
+.title {
+    margin: 0;
+    padding-bottom: 16px;
+
+    border-bottom: 1px solid var(--table-border);
+
+    color: var(--text-color);
+    font-size: var(--fs-xl);
+    line-height: 1.25;
+
+    overflow-wrap: anywhere;
+}
+
+.infoGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 24px;
+
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--table-border);
+}
+
+.infoBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.infoLabel {
+    color: var(--text-color);
+    font-size: var(--fs-xs);
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    opacity: 0.58;
+}
+
+.infoValue {
+    color: var(--text-color);
+    font-size: var(--fs-md);
+    font-weight: 700;
+    line-height: 1.4;
+
+    overflow-wrap: anywhere;
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sectionTitle {
+    margin: 0;
+
+    color: var(--text-color);
+    font-size: var(--fs-xs);
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    opacity: 0.58;
+}
+
+.description {
+    margin: 0;
+    color: var(--text-color);
+    font-size: var(--fs-md);
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+
+    padding: 4px 10px;
+    border-radius: 999px;
+
+    font-size: var(--fs-sm);
+    font-weight: 700;
+}
+
+.badgeCritical,
+.badgeFailure {
+    color: var(--text-sidebar);
+    background-color: var(--error-color);
+}
+
+.badgeLow {
+    color: var(--text-sidebar);
+    background-color: var(--secondary-color);
+}
+
+.badgeSuccess {
+    color: var(--text-sidebar);
+    background-color: var(--success-color);
+}
+
+@media (max-width: 640px) {
+    :global(dialog):has(.detailContent) {
+        top: auto;
+        right: 0;
+        bottom: 0;
+        left: 0;
+
+        width: 100%;
+        max-width: 100%;
+        max-height: 92vh;
+
+        margin: 0;
+        transform: none;
+
+        border-radius:
+            var(--radius-sm)
+            var(--radius-sm)
+            0
+            0;
+    }
+
+    :global(dialog):has(.detailContent) > div {
+        padding: 20px;
+    }
+
+    .infoGrid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .title {
+        font-size: var(--fs-lg);
+    }
+}

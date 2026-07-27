@@ -1,0 +1,72 @@
+.tableContainer {
+    flex: var(--table-flex);
+    width: var(--table-width);
+    height: var(--table-height);
+    min-width: 0;
+    overflow-x: auto;
+    overflow-y: auto;
+    border-radius: var(--table-radius);
+    border: 1px solid var(--table-border);
+    background-color: var(--table-bg);
+}
+
+.customTable {
+    width: 100%;
+    border-collapse: collapse;
+    color: var(--table-text-color);
+
+}
+
+.tableHeader {
+    background-color: var(--table-header-bg);
+    padding: 16px;
+    text-align: left;
+    font-weight: bold;
+    width: fit-content;
+}
+
+.tableRow {
+    background-color: var(--table-row-bg);
+    transition: background var(--transition-fast);
+    width: fit-content;
+}
+
+.tableRow:hover {
+    background-color: var(--table-row-hover);
+}
+.tableRow:focus-within {
+    outline: 2px solid var(--table-border);
+    outline-offset: -2px;
+}
+
+.clickableRow {
+    cursor: pointer;
+}
+
+.tableCell {
+    padding: 16px;
+}
+.actionButton{
+    background-color: var(--text-mark);
+    border-radius: var(--radius-sm);
+    color: var(--text-sidebar);
+    border: none;
+    padding: 8px;
+    font-weight: bold;
+}
+.emptyState {
+  padding: 40px 12px;
+  color: var(--text-color);
+  opacity: 0.7;
+  font-style: italic;
+}
+
+
+@media (max-width: 1024px) {
+    .tableHeader {
+        padding: 8px;
+    }
+    .tableCell {
+    padding: 8px;
+}
+}

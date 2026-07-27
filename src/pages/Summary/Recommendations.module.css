@@ -1,0 +1,161 @@
+.pageContainer {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+
+    padding: 24px;
+    gap: 20px;
+    box-sizing: border-box;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior-y: contain;
+}
+
+.tableContainer {
+    display: flex;
+    flex: 2;
+    flex-direction: column;
+    gap: 20px;
+    background-color: var(--primary-bg);
+    padding: 20px;
+    border-radius: var(--radius-sm);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.cardContainer {
+    gap: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+
+.actionGroup {
+    display: flex;
+    flex: 1;
+    justify-content: flex-end;
+}
+
+.filtersCard {
+    display: flex;
+    align-items: flex-end;
+    gap: 16px;
+    background: var(--primary-bg);
+    border-radius: var(--radius-sm);
+    padding: 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    flex-wrap: wrap;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.filterField {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+    min-width: 140px;
+}
+
+.filterButtonWrapper {
+    display: flex;
+}
+
+:global(html:not([data-theme="dark"])) .filterButtonWrapper button {
+    background-color: var(--primary-color) !important;
+}
+
+:global(html:not([data-theme="dark"])) .filterButtonWrapper button:hover {
+    background-color: var(--primary-color-hover) !important;
+}
+
+.criticalBadge {
+    background-color: var(--error-color);
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: var(--fs-sm);
+    font-weight: 600;
+    text-align: center;
+    color: var(--text-sidebar);
+    
+}
+
+.mediumBadge {
+    background-color: var(--secondary-color);
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: var(--fs-sm);
+    font-weight: 600;
+    text-align: center;
+    color: var(--text-sidebar);
+    
+}
+
+.otherBadge {
+    background-color: var(--secondary-bg);
+    padding: 4px 10px;
+    border-radius: 999px;
+    text-align: center;
+    font-size: var(--fs-sm);
+    font-weight: 600;
+    color: var(--text-color);
+    border: 1px solid var(--text-mark);
+    
+}
+@media (max-width: 1270px) {
+  .filtersCard {
+        align-items: normal;
+        flex-direction: column;
+    }
+}
+@media (max-width: 1024px) {
+    .pageContainer {
+        height: 100%;
+        min-height: 0;
+        margin-top:4rem;
+        padding: 16px;
+        overflow-y: auto;
+        overflow-x: hidden;
+    }
+
+    .cardContainer {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .tableContainer {
+        flex: none;
+    }
+
+    .filtersCard {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .filterField {
+        min-width: calc(50% - 6px);
+    }
+
+    .filterButtonWrapper {
+        width: 100%;
+    }
+
+    .filterButtonWrapper button {
+        width: 100% !important;
+    }
+}

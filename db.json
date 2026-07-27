@@ -1,0 +1,109 @@
+{
+  "users": [
+    {
+      "id": "IAd0ZCQ2NYY",
+      "firstName": "Yuri",
+      "lastName": "dos Santos Martins",
+      "cpf": "969.598.376-69",
+      "email": "yuri.martins04@gmail.com",
+      "password": "123",
+      "role": "ROLE_ADMIN",
+      "phone": "33999684889",
+      "address": "Rua Ipê Roxo, s/n",
+      "status": "ACTIVE",
+      "deactivatedAt": null,
+      "createdAt": "2026-07-09T20:00:43.530Z",
+      "updatedAt": "2026-07-13T16:44:07.380Z"
+    },
+    {
+      "id": "vkgxpeTH81c",
+      "firstName": "Yuri",
+      "lastName": "dos Santos Martins",
+      "cpf": "203.138.207-16",
+      "email": "yuri.martins04@gmail.com",
+      "password": "1234",
+      "role": "ROLE_ADMIN",
+      "phone": "33999684889",
+      "address": "Rua Ipê Roxo, s/n",
+      "status": "ACTIVE",
+      "deactivatedAt": null,
+      "createdAt": "2026-07-10T22:19:34.909Z",
+      "updatedAt": "2026-07-13T16:44:03.251Z"
+    },
+    {
+      "firstName": "Yuri",
+      "lastName": "dos Santos Martins",
+      "cpf": "504.617.140-60",
+      "email": "yuri.martins04@gmail.com",
+      "password": "123",
+      "role": "ROLE_ADMIN",
+      "phone": "33999684889",
+      "address": "Rua Ipê Roxo, s/n",
+      "status": "ACTIVE",
+      "deactivatedAt": null,
+      "createdAt": "2026-07-13T16:43:50.469Z",
+      "updatedAt": "2026-07-13T16:43:50.469Z",
+      "id": "cm9HNYwYKXE"
+    }
+  ],
+  "products": [
+    {
+      "id": "PST-1020",
+      "firstName": "Pastilha freio dianteira",
+      "codigoSK": "12345678901234",
+      "oem": "PD 123456789",
+      "partNumber": "PFD1234",
+      "priceDisplay": "189,90",
+      "stock": 5,
+      "minStock": 1,
+      "description": "",
+      "price": 189.9
+    },
+    {
+      "id": "VEL-NGK7",
+      "firstName": "Vela NGK BPR7ES",
+      "category": "Ignição",
+      "compatibility": "Onix, Prisma",
+      "price": 28.5,
+      "stock": 8
+    },
+    {
+      "id": "FLT-7122",
+      "firstName": "Filtro de óleo W712/22",
+      "category": "Motor",
+      "compatibility": "Onix, HB20",
+      "price": 45,
+      "stock": 5
+    },
+    {
+      "id": "NTsd6BJXisQ",
+      "firstName": "Vela de Ignição G-Power",
+      "codigoSK": "25610-450",
+      "oem": "VW 032905601B",
+      "partNumber": "BKR6EIX",
+      "priceDisplay": "125,50",
+      "stock": 6,
+      "minStock": 1,
+      "description": "",
+      "price": 125.5
+    }
+  ],
+  "sales": [
+    {
+      "saleNumber": 1001,
+      "operator": "Carlos Henrique Silva",
+      "date": "2026-07-09T00:49:17.698Z",
+      "items": [
+        {
+          "productId": "PST-1020",
+          "firstName": "Pastilha freio dianteira",
+          "quantity": 3,
+          "price": 189.9
+        }
+      ],
+      "total": 569.7,
+      "id": "VCZ0zpnL4Qg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

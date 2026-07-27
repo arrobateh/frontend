@@ -1,0 +1,29 @@
+.container{
+display: flex;
+  gap: 8px;
+  width: 100%;
+  flex-wrap: wrap;
+  
+}
+.chip{
+background-color: var(--primary-bg);
+  color: var(--text-color);
+  border: none;
+  flex: 1;
+  font-size: var(--fs-base);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+.chip:hover{
+background-color: var(--primary-bg-hover);
+}
+.active{
+    background-color: var(--text-mark);
+    color: var(--text-sidebar);
+}
+.active:hover{
+    background-color: var(--text-mark-hover);
+}

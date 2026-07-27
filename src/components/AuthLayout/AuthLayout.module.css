@@ -1,0 +1,133 @@
+.background {
+    display: flex;
+    align-items: center;
+    gap: clamp(2rem, 15vw, 350px);
+    min-height: 100vh;
+    padding: 0 2rem;
+    background: linear-gradient(
+        90deg,
+        var(--primary-color), 
+        var(--primary-bg));
+} 
+
+.logoContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    max-width: 400px;
+    gap: 5rem;
+    height: 100%;
+}
+
+.logo {
+    height: 130px;
+    padding: 0.5rem;
+    margin-left: 0.5rem;
+    object-fit: contain;
+}
+
+.logoText {
+    font-size: clamp(0.85rem, 1.4vw, 1.05rem);
+    color: #ffffff;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
+    padding: 0.75rem;
+    margin-left: 1.75rem;
+}
+
+.controls {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 9999;
+}
+
+.skipLink {
+  position: absolute;
+  top: -40px;
+  left: 8px;
+  background-color: var(--primary-color);
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-sm);
+  font-weight: bold;
+  text-decoration: none;
+  z-index: 20000;
+  transition: top 0.2s ease;
+}
+
+.skipLink:focus {
+  top: 8px;
+}
+
+
+@media (max-width: 1024px) {
+    .background {
+        flex-direction: column;
+        gap: 2rem;
+        padding: 1rem;
+        padding-top: 4.5rem;
+        background: linear-gradient(
+        to bottom,
+        var(--primary-color),
+        var(--primary-color), 
+        var(--primary-bg));
+    }
+    .logoContainer {
+        max-width: 550px;
+        gap: 2rem;
+    }
+    .controls {  
+        top: 15px;
+        right: 15px;
+        gap: 8px;
+        background-color: #ffffff88;
+        border-radius: var(--radius-sm);
+    }
+}
+
+@media (max-width: 820px) {  
+    .background {
+        padding-top: 4rem;
+    }
+    .logoContainer {
+        max-width: 450px;
+    }
+
+    .logoText {
+        font-size: var(--fs-sm);
+    }
+    .controls {
+        top: 10px;
+        right: 10px;
+        gap: 6px;
+    }
+}
+
+@media (max-height: 650px) {
+    .background {
+        flex-direction: row;
+        justify-content: flex-start;
+        gap: 2rem;
+        padding: 1rem 2rem;
+        min-height: 100vh;
+    }
+    .logoContainer {
+        max-width: 320px;
+        gap: 1rem;
+    }
+    .logoText {
+        font-size: var(--fs-sm);
+    }
+    .controls {
+        top: 8px;
+        right: 8px;
+        gap: 6px;
+    }
+} 
+
+

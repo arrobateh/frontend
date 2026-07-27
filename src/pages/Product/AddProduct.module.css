@@ -1,0 +1,397 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    line-height: 1.6;
+    padding: 22px;
+    box-sizing: border-box;
+    color: var(--text-color);
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
+}
+
+.header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    flex-shrink: 0;
+}
+
+.header h1 {
+    font-size: var(--fs-lg);
+}
+
+.actionGroup {
+    display: flex;
+    gap: 12px;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+}
+
+.actionGroup button:hover {
+    filter: none;
+}
+
+.contentGrid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    align-items: stretch;
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+}
+
+.card {
+    background: var(--primary-bg);
+    border-radius: var(--radius-sm);
+    padding: 22px;
+    border: 1px solid var(--table-border);
+    box-sizing: border-box;
+    height: 100%;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+.previewCardWrapper {
+    box-sizing: border-box;
+    background: var(--primary-bg);
+    border-radius: var(--radius-sm);
+    padding: 16px;
+    border: 1px solid var(--table-border);
+    height: 100%;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+.card h2 {
+    font-size: var(--fs-md);
+    font-weight: 700;
+    margin-bottom: 16px;
+    margin-top: 0;
+}
+
+.previewCardWrapper h2 {
+    font-size: var(--fs-md);
+    font-weight: 700;
+    margin-bottom: 10px;
+    margin-top: 0;
+}
+
+.sectionTitle {
+    font-size: var(--fs-md);
+    font-weight: 700;
+    margin-top: 18px;
+    margin-bottom: 16px;
+    padding-top: 18px;
+    border-top: 1px solid var(--table-border);
+}
+
+/* ── Grids de formulário ── */
+.formGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 18px;
+}
+
+.priceStockGrid {
+    display: grid;
+    grid-template-columns: 1fr minmax(110px, 160px) minmax(110px, 160px);
+    gap: 18px;
+    align-items: stretch;
+    margin-bottom: 18px;
+}
+
+.priceStockGrid > * {
+    min-width: 0;
+}
+
+/* ── Wrapper de campo com hint ── */
+.fieldWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    justify-content: flex-end;
+}
+
+.fieldHint {
+    font-size: var(--fs-sm);
+    font-weight: 600;
+    color: var(--text-color);
+    opacity: 1;
+    line-height: 1.3;
+    margin: 0;
+}
+
+/* ── Quantity stepper ── */
+.quantityField {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    justify-content: flex-end;
+}
+
+.quantityField :global(.QuantityStepper),
+.quantityField > div {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: flex-start;
+    width: max-content !important;
+}
+
+.quantityField :global(.QuantityStepper) input,
+.quantityField > div input {
+    width: 150px !important;
+    flex-shrink: 0;
+    background-color: var(--secondary-bg) !important;
+    color: var(--text-color) !important;
+    border: 1px solid var(--table-border) !important;
+}
+
+.quantityError {
+    font-size: var(--fs-xs);
+    color: var(--error-color);
+}
+
+/* ── Textarea ── */
+.textarea,
+.textarea textarea {
+    width: 100% !important;
+    box-sizing: border-box;
+    min-height: 72px;
+    padding: 10px;
+    resize: vertical;
+    font-family: inherit;
+    font-size: var(--fs-sm);
+    background-color: var(--secondary-bg) !important;
+    color: var(--text-color) !important;
+    border: 1px solid var(--table-border) !important;
+    box-shadow: none !important;
+    outline: none;
+}
+
+/* ── Erro geral ── */
+.errorSummary {
+    background: rgb(from var(--error-color) r g b / 0.1);
+    color: var(--error-color);
+    padding: 14px 16px;
+    border-radius: var(--radius-sm);
+    font-size: var(--fs-sm);
+    flex-shrink: 0;
+}
+
+/* ── Mensagem de erro abaixo do campo ── */
+.fieldErrorMsg {
+    font-size: var(--fs-xs);
+    color: var(--error-color);
+    margin-top: 2px;
+    line-height: 1.3;
+}
+
+/* ── Destaque de erro nos campos ── */
+.fieldError :global(input),
+.fieldError :global(textarea),
+.fieldError :global(select) {
+    border-color: var(--error-color) !important;
+    outline: none;
+}
+
+/* ── Footer ── */
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid var(--table-border);
+}
+
+.footerHint {
+    font-size: var(--fs-xs);
+    color: var(--text-color);
+    opacity: 0.6;
+    max-width: 360px;
+}
+
+/* ── Prévia ── */
+.previewBadge {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 10px;
+    border-radius: var(--radius-sm);
+    background: var(--secondary-color);
+    color: #fff;
+    font-size: var(--fs-xs);
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.previewCard {
+    background: var(--secondary-bg);
+    border-radius: var(--radius-sm);
+    padding: 12px;
+}
+
+.previewName {
+    font-size: var(--fs-md);
+    font-weight: 700;
+    color: var(--text-color);
+    margin-bottom: 4px;
+}
+
+.previewMeta {
+    font-size: var(--fs-xs);
+    color: var(--text-color);
+    opacity: 0.65;
+    margin-bottom: 10px;
+}
+
+.previewCodes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+.previewCodes span {
+    font-size: var(--fs-xs);
+    color: var(--text-color);
+    background: var(--primary-bg);
+    border: 1px solid var(--table-border);
+    border-radius: var(--radius-sm);
+    padding: 2px 7px;
+}
+
+.previewStats {
+    display: flex;
+    gap: 16px;
+}
+
+.previewStat {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.previewStatLabel {
+    font-size: var(--fs-xs);
+    color: var(--text-color);
+    opacity: 0.6;
+}
+
+.previewStatValue {
+    font-size: var(--fs-lg);
+    font-weight: 700;
+}
+
+.previewPrice { color: #0f9d78; }
+.previewQty   { color: var(--text-mark); }
+
+.previewDescription {
+    margin-top: 10px;
+    padding-top: 8px;
+    border-top: 1px solid var(--table-border);
+    font-size: var(--fs-xs);
+    color: var(--text-color);
+    opacity: 0.75;
+    line-height: 1.5;
+    white-space: pre-wrap;
+}
+
+.previewEmpty {
+    font-size: var(--fs-sm);
+    color: var(--text-color);
+    opacity: 0.7;
+}
+
+/* ── Responsividade ── */
+@media (max-width: 1024px) {
+    .container {
+        height: auto;
+        overflow-y: auto;
+    }
+
+    .contentGrid {
+        grid-template-columns: 1fr;
+        flex: none;
+        overflow: visible;
+    }
+
+    .card {
+        height: auto;
+        max-height: none;
+        overflow-y: visible;
+    }
+
+    .previewCardWrapper {
+        height: auto;
+        max-height: none;
+        overflow-y: visible;
+    }
+
+    .formGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 16px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .card,
+    .previewCardWrapper {
+        padding: 16px;
+    }
+
+    .formGrid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    /* FIX 2: Mantém as áreas de quantidade lado a lado no mobile */
+    .priceStockGrid {
+        grid-template-columns: 1fr 1fr; /* Duas colunas iguais */
+        gap: 16px;
+    }
+
+    /* O valor de venda (primeiro filho) ocupa a largura total (as duas colunas) */
+    .priceStockGrid > :first-child {
+        grid-column: span 2;
+    }
+
+    .quantityField {
+        width: 100%;
+    }
+
+    .sectionTitle {
+        padding-top: 16px;
+    }
+
+    .footer {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+    }
+
+    .actionGroup {
+        justify-content: stretch;
+    }
+
+    .actionGroup > * {
+        flex: 1;
+    }
+
+    .footerHint {
+        max-width: 100%;
+    }
+}

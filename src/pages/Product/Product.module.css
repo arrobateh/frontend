@@ -1,0 +1,486 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+
+  gap: 20px;
+  line-height: 1.6;
+  padding: 24px;
+
+  box-sizing: border-box;
+  color: var(--text-color);
+
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior-y: contain;
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+
+.actionGroup {
+  display: flex;
+  gap: 12px;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+
+.errorSummary {
+  color: var(--error-color);
+  padding: 14px 16px;
+  background: var(--primary-bg);
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-sm);
+  border: 1px solid var(--error-color);
+}
+
+.filtersCard {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+  background: var(--primary-bg);
+  border-radius: var(--radius-sm);
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.filterField {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.filterField label {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.filterField select {
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  background: var(--primary-bg);
+  color: var(--text-color);
+  border: 1px solid var(--table-border);
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-base);
+  font-family: inherit;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.searchInput {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 12px;
+  color: var(--text-color);
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.searchInput input {
+  width: 100%;
+  height: 42px;
+  padding: 0 12px 0 36px;
+  background: var(--primary-bg);
+  color: var(--text-color);
+  border: 1px solid var(--table-border);
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-base);
+  font-family: inherit;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.searchInput input::placeholder {
+  color: var(--text-color);
+  opacity: 0.55;
+}
+
+.filterField select:focus-visible,
+.searchInput input:focus-visible {
+  outline: 3px solid var(--secondary-color);
+  outline-offset: 2px;
+}
+
+.contentGrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.card {
+  background: var(--primary-bg);
+  border-radius: var(--radius-sm);
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  min-width: 0;
+}
+
+.card h2 {
+  font-size: var(--fs-md);
+  margin-bottom: 20px;
+}
+
+.detailHeading:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.detailHeading:focus-visible {
+  outline: 3px solid var(--secondary-color);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.cardHeader h2 {
+  margin-bottom: 0;
+}
+
+.countBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 99px;
+  background: var(--secondary-color);
+  color: var(--text-sidebar);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.emptyState {
+  font-size: var(--fs-sm);
+  color: var(--text-color);
+  opacity: 0.78;
+  padding: 24px 4px;
+  text-align: center;
+}
+
+.productName {
+  font-weight: 700;
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  white-space: nowrap;
+  margin-bottom: 8px;
+}
+
+.activeBadge {
+  composes: statusBadge;
+  background-color: var(--success-color);
+  color: var(--text-sidebar);
+}
+
+.inactiveBadge {
+  composes: statusBadge;
+  background-color: var(--error-color);
+  color: var(--text-sidebar);
+}
+
+.abbr {
+  text-decoration-style: dotted;
+  cursor: help;
+}
+
+.paginationFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.paginationInfo {
+  font-size: var(--fs-sm);
+  color: var(--text-color);
+  opacity: 0.78;
+}
+
+.paginationActions {
+  display: flex;
+  gap: 10px;
+}
+
+.previewCardWrapper {
+  position: sticky;
+  top: 16px;
+  max-height: calc(100vh - 100px);
+  box-sizing: border-box;
+  background: var(--primary-bg);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+  border: 1px solid var(--table-border);
+}
+
+.previewCardWrapper h2 {
+  font-size: var(--fs-md);
+  font-weight: 700;
+  margin-bottom: 10px;
+  margin-top: 0;
+}
+
+.previewCard {
+  background: var(--secondary-bg);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+}
+
+.previewName {
+  font-size: var(--fs-md);
+  font-weight: 700;
+  color: var(--text-color);
+  margin-bottom: 4px;
+}
+
+.previewMeta {
+  font-size: var(--fs-xs);
+  color: var(--text-color);
+  opacity: 0.65;
+  margin-bottom: 10px;
+}
+
+.previewStats {
+  display: flex;
+  gap: 16px;
+}
+
+.previewStat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.previewStatLabel {
+  font-size: var(--fs-xs);
+  color: var(--text-color);
+  opacity: 0.6;
+}
+
+.previewStatValue {
+  font-size: var(--fs-lg);
+  font-weight: 700;
+}
+
+.previewPrice {
+  color: #0f9d78;
+}
+
+.previewQty {
+  color: var(--text-mark);
+}
+
+.previewEmpty {
+  font-size: var(--fs-sm);
+  color: var(--text-color);
+  opacity: 0.7;
+}
+
+.previewContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.detailActions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.actionGroup :global(button:focus-visible),
+.paginationActions :global(button:focus-visible),
+.detailActions :global(button:focus-visible) {
+  outline: 3px solid var(--secondary-color);
+  outline-offset: 2px;
+}
+
+@media (max-width: 1100px) {
+  .filtersCard {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .contentGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .previewCardWrapper {
+    position: static;
+    max-height: none;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .actionGroup {
+    width: 100%;
+  }
+
+  .actionGroup :global(button) {
+    flex: 1;
+  }
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 16px;
+  }
+
+  .filtersCard {
+    padding: 16px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+  .cardHeader {
+    flex-wrap: wrap;
+  }
+
+  .paginationFooter {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .paginationActions {
+    justify-content: stretch;
+  }
+
+  .paginationActions :global(button) {
+    flex: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+
+.stockModalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+}
+
+.stockModal {
+  background: var(--primary-bg);
+  border-radius: var(--radius-sm);
+  padding: 28px 24px 20px;
+  width: min(360px, calc(100vw - 48px));
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-sizing: border-box;
+}
+
+.stockModalTitle {
+  font-size: var(--fs-md);
+  font-weight: 700;
+  margin: 0 0 4px;
+}
+
+.stockModalProduct {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  margin: 0;
+}
+
+.stockModalMeta {
+  font-size: var(--fs-xs);
+  color: var(--text-color);
+  opacity: 0.6;
+  margin: 0 0 8px;
+}
+
+.stockModalField {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.stockModalField label {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.stockQtyInput {
+  height: 42px;
+  padding: 0 12px;
+  background: var(--primary-bg);
+  color: var(--text-color);
+  border: 1px solid var(--table-border);
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-base);
+  font-family: inherit;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.stockQtyInput:focus-visible {
+  outline: 3px solid var(--secondary-color);
+  outline-offset: 2px;
+}
+
+.stockModalActions {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+}

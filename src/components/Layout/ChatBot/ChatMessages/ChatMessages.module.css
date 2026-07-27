@@ -1,0 +1,32 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  min-height: 100%;
+}
+
+.userRow {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  animation: messageAppear 0.25s ease-out;
+}
+
+.botRow {
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
+  animation: messageAppear 0.25s ease-out;
+}
+
+@keyframes messageAppear {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

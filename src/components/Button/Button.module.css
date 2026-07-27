@@ -1,0 +1,33 @@
+.base-button {
+  width: var(--btn-width);
+  height: var(--btn-height);
+  background-color: var(--btn-bg);
+  border-radius: var(--btn-radius);
+  display: flex;
+  align-items: center;
+  justify-content: var(--btn-justify);
+  gap: 10px;
+  border: var(--btn-border, none);
+  font-size: var(--btn-font-size, 1rem);
+  cursor: pointer;
+  padding: 1rem;
+  transition: background-color 0.2s ease, border-color 0.2s ease, opacity 0.15s ease, transform 0.1s ease;
+    font-weight: bold;
+  font-size: var(--btn-font-size);
+  color: var(--btn-color);
+  font-family: var(--btn-font-family);
+}
+
+.base-button:hover {
+  background-color: var(--btn-hover-bg);
+  filter: brightness(1.15);
+  transform: scale(0.95);
+  align-items: center;
+}
+
+.base-icon {
+  width: var(--btn-icon-size, 18px);
+  height: var(--btn-icon-size, 18px);
+  flex-shrink: 0;
+  color: var(--btn-color);
+}

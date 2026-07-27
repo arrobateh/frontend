@@ -1,0 +1,68 @@
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex: 1;
+}
+
+.input {
+    width: var(--input-width);
+    border-radius: var(--input-radius);
+    padding: 10px;
+    border: 1px solid var(--input-border);
+    background-color: var(--input-bg);
+    height: var(--input-height);
+    color: var(--input-text);
+    font-size: var(--fs-base);
+    cursor: pointer;
+}
+
+.input:hover {
+    background-color: var(--input-hover-bg);
+}
+
+.text {
+    font-size: var(--fs-sm);
+    font-weight: bold;
+    color: var(--input-text-color);
+}
+
+.input-wrapper {
+    position: relative;
+    width: var(--input-width);
+}
+
+.input-wrapper .input {
+    width: 100%;
+    padding-right: 40px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 4px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    color: var(--text-color);
+    padding: 8px;
+    min-height: 44px;
+    opacity: 1;
+    height: 100%;
+    width: 15%;
+}
+
+.toggle-password:hover {
+    opacity: 1;
+}
+
+.toggle-password:focus-visible {
+    outline: 2px solid var(--secondary-color);
+    outline-offset: 2px;
+    border-radius: 4px;
+}

@@ -1,0 +1,47 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form {
+    justify-content: space-evenly;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 15px;
+
+}
+
+.dates {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2rem;
+    padding: 20px;
+    gap: 10px;
+
+}
+
+.error {
+    color: var(--error-color);
+    border: 1px solid var(--secondary-bg-hover);
+    background-color: #FEE4E2;
+    padding: 5px;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    margin-top: 2px;
+    display: inline-block;
+    width: 195px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+@media (max-width: 1024px) {
+    .dates {
+        flex-direction: column;
+        height: auto;
+        overflow: auto;
+
+    }
+}

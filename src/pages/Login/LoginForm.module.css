@@ -1,0 +1,114 @@
+.login-form-container {
+  border-radius: var(--radius-sm);
+  padding: clamp(20px, 4vw, 40px);
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  background-color: var(--primary-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column; 
+  width: 100%;
+  max-width: clamp(400px, 55vw, 750px);
+}
+
+.login-form-title {
+  font-size: var(--fs-lg);
+  font-weight: bold;
+  margin: 20px;
+  color: var(--text-color);
+}
+
+.login-form-subtitle {
+  font-size: var(--fs-sm);
+  margin-bottom: 20px;
+  color: var(--text-color);
+  margin-top: 10px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.login-form-error {
+  color: var(--error-color);
+  font-size: var(--fs-sm);
+  margin-bottom: 10px;
+}
+
+.remember-me-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.forgot-password-link {
+  font-size: var(--fs-xs);
+  font-weight: bold;
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+.forgot-password-link:hover, .forgot-password-link:focus {
+  text-decoration: underline;
+}
+
+@media (max-width: 1024px) {
+
+  .login-form-title {
+    font-size: var(--fs-lg);
+  }
+
+  .login-form-subtitle {
+    font-size: var(--fs-base);
+  }
+}
+
+
+@media (max-width: 480px) {
+  .login-form-container {
+    padding: 12px;
+  }
+
+  .login-form-title {
+    font-size: var(--fs-base);
+    margin: 10px;
+  }
+
+  .login-form-subtitle {
+    font-size: var(--fs-sm);
+    margin-bottom: 10px;
+  }
+
+  .login-form {
+    gap: 10px;
+  }
+
+
+@media (max-height: 650px) and (orientation: landscape) {
+  .login-form-container {
+    padding: 12px;
+    max-width: 380px;
+  }
+
+  .login-form-title {
+    font-size: var(--fs-sm);
+    margin: 8px;
+  }
+
+  .login-form-subtitle {
+    font-size: var(--fs-xs);
+    margin-bottom: 6px;
+  }
+
+  .login-form {
+    gap: 8px;
+  }
+}      
+
+
+
+}

@@ -1,0 +1,47 @@
+.modal {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    border: none;
+    border-radius: var(--radius-sm);
+    padding: 10px;
+    background-color: var(--primary-bg);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    width: 95%;
+    max-width: 800px;
+    top: 50%;
+    left: 50%;
+    right: auto;
+    bottom: auto;
+    margin-right: -50%;
+    transform: translate(-50%, -50%);
+    color: var(--text-color);
+    
+}
+
+.modal::backdrop {
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(4px);
+}
+
+.content {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.closeButton {
+    background: none;
+    display: flex;
+    justify-content: flex-end; 
+    border: none;
+    color: var(--text-color);
+    font-size: 1.1rem;
+    cursor: pointer;
+    opacity: 0.6;
+}
+
+.closeButton:hover {
+  opacity: 1;
+}
